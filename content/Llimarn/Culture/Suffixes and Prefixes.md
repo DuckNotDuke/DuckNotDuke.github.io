@@ -12,7 +12,7 @@ These are the suffixes/prefixes I use to help make names for places.
 6. Hest/Thest: Settlement.
 7. Forn: Castle or fort.
 8. Nil: Hole.
-9. Ram: Rain.
+9. Rue: Rain.
 10. Nilpolm: A mine. A combination of Nil and Polm.
 # The People From Across the Sea
 1. Ku: Means middle man, or a in between location.
