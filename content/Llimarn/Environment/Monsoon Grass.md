@@ -8,7 +8,7 @@ World: Llimarn
 Monsoon grass is a blanket term for two different plants with a symbiotic relationship. These two plants are Polmap grass and Wesimar moss.
 
 ## Polmap Grass
-Polmap grass is a knee to waist height grass that comes in deep greens. Polmap grass slows down water, as well as keeps soil from being washed away with their roots. The blades of Polmap grass have a waxy cover, which makes rain flow flow right of them, these root systems also leave holes for water flow.
+Polmap grass is a knee to waist height grass that comes in deep greens. Polmap grass slows down water, as well as keeps soil from being washed away with their roots. The blades of Polmap grass have a waxy cover, which makes rain flow right of them, these root systems also leave holes for water flow.
 
 Polmap grass has various uses, such as an edible (if bland) food. One use of Polmap grass is being used as a material in hats. For more on how a hat is made from Polmap grass is made, see [[Clothing In Llimarn]].
 
