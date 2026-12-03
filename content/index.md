@@ -9,7 +9,7 @@ I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a
 > [!multi-column]
 > 
 > >[!info] About Me
-> >I started this site after I saw a video about the old internet revivial. After multable renaming of the site and false starts, I have finally created this! I am an avid TTRPG player, and I have worked on many worldbuidling projects. I hope you like the ones I share here!
+> >I started this site after I saw a video about the old internet revivial. After multiable renaming of the site and false starts, I have finally created this! I am an avid TTRPG player, and I have worked on many worldbuidling projects. I hope you like the ones I share here.
 >
 > >[!example] Good Starting Article
 > >1. [[Clothing In Llimarn]] - This article goes over the common clothing in Llimarn, such as Polmap hats.
