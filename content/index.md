@@ -18,7 +18,7 @@ I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a
 > >[!note] 88x31
 > >Heres a 88x31 button for you if you ever want to link to my site. Please host the image on your own site!
 > >![[South Rain 88x31.png]]
-> >`<a href="https://southrain.net"><img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated;"></a>`
+> >`<a href="https://southrain.net"><img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0;"></a>`
 
 <iframe width="100%" height="450" src="https://southrain.atabook.org" style="border: none;"></iframe>
 <div>
