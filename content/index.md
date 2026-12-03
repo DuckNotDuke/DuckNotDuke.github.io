@@ -8,23 +8,28 @@ I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a
 
 > [!multi-column]
 > 
-> >[!note] About Me
+> >[!info] About Me
 > >I started this site after I saw a video about the old internet revivial. After multable renaming of the site and false starts, I have finally created this! I am an avid TTRPG player, and I have worked on many worldbuidling projects. I hope you like the ones I share here!
 >
-> >[!note] Good Starting Article
+> >[!example] Good Starting Article
 > >1. [[Clothing In Llimarn]] - This article goes over the common clothing in Llimarn, such as Polmap hats.
 > >2. [[Monsoon Grass]] - This article documents a common plant in Llimarn, or more specifically, two plants with a symbiotic relationship under the umbrella term of "Monsoon Grass."
 >
-> >[!note] 88x31
+> >[!tip] 88x31
 > >Heres a 88x31 button for you if you ever want to link to my site. Please host the image on your own site!
 > >![[South Rain 88x31.png]]
-> >`<a href="https://southrain.net"><img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0;"></a>`
-
+> >`<a href="https://southrain.net"><img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;"></a>`
 <iframe width="100%" height="450" src="https://southrain.atabook.org" style="border: none;"></iframe>
-<div>
+<div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
+
 <a href="https://sweetembed.neocities.org/" style="display:inline-flex; align-items:center; justify-content:center; width:88px; height:31px; background:#000; border:1px solid #0f0; color:#0f0; font-family:monospace; font-size:9px; text-decoration:none; box-sizing:border-box; text-align:center; line-height:10px;">BEST VIEWED<br>IN DARK</a>  
-<a href="#" style="display:inline-flex; align-items:center; justify-content:center; width:88px; height:31px; background:#000; border:1px solid #555; color:#fff; font-family:monospace; font-size:9px; text-decoration:none; box-sizing:border-box;"><span style="color:red; margin-right:3px;">&hearts;</span> INDIE WEB</a> 
-<a href="#" style="display:inline-flex; align-items:center; justify-content:center; width:88px; height:31px; background:#000; border:1px solid #f00; color:#f00; font-family:monospace; font-size:9px; text-decoration:none; box-sizing:border-box; text-align:center; line-height:10px;">ANTI CORP<br>WEB</a>
-<a href="https://the-selvan.neocities.org/"><img src="https://southrain.net/images/the-selvan.png" alt="The Selvan 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0;"></a> 
-<a href="https://ourearthlystars.neocities.org/"><img src="https://southrain.net/images/ourearthlystars.png" alt="Our Earthly Stars" height="31" width="88" style="image-rendering: pixelated; border-radius: 0;"></a>
+
+<a href="https://sweetembed.neocities.org/" style="display:inline-flex; align-items:center; justify-content:center; width:88px; height:31px; background:#000; border:1px solid #f00; color:#f00; font-family:monospace; font-size:9px; text-decoration:none; box-sizing:border-box; text-align:center; line-height:10px;">ANTI CORP<br>WEB</a>
+
+<a href="https://sweetembed.neocities.org/" style="display:inline-flex; align-items:center; justify-content:center; width:88px; height:31px; background:#000; border:1px solid #555; color:#fff; font-family:monospace; font-size:9px; text-decoration:none; box-sizing:border-box;"><span style="color:red; margin-right:3px;">&hearts;</span> INDIE WEB</a> 
+
+<a href="https://the-selvan.neocities.org/"><img src="https://southrain.net/images/the-selvan.png" alt="The Selvan 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;"></a> 
+
+<a href="https://ourearthlystars.neocities.org/"><img src="https://southrain.net/images/ourearthlystars.png" alt="Our Earthly Stars" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;"></a>
+
 </div>
