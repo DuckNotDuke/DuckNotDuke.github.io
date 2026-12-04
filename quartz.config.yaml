@@ -257,8 +257,6 @@ plugins:
       links:
         GitHub: https://github.com/DuckNotDuke/DuckNotDuke.github.io
         © 2026 South Rain Press. All rights reserved.: https://ducknotduke.github.io/
-
-</div>
     layout:
       position: footer
       priority: 50
