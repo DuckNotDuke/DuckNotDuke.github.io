@@ -28,8 +28,8 @@ I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a
 
 <a href="https://sweetembed.neocities.org/" style="display:inline-flex; align-items:center; justify-content:center; width:88px; height:31px; background:#000; border:1px solid #555; color:#fff; font-family:monospace; font-size:9px; text-decoration:none; box-sizing:border-box;"><span style="color:red; margin-right:3px;">&hearts;</span> INDIE WEB</a> 
 
-<a href="https://the-selvan.neocities.org/"><img src="https://southrain.net/images/the-selvan.png" alt="The Selvan 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;"></a> 
+<a href="https://the-selvan.neocities.org/"><img src="https://southrain.net/images/the-selvan.png" alt="The Selvan 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a> 
 
-<a href="https://ourearthlystars.neocities.org/"><img src="https://southrain.net/images/ourearthlystars.png" alt="Our Earthly Stars" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;"></a>
+<a href="https://ourearthlystars.neocities.org/"><img src="https://southrain.net/images/ourearthlystars.png" alt="Our Earthly Stars" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
 </div>
