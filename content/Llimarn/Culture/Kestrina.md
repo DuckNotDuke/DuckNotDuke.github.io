@@ -2,6 +2,7 @@
 aliases:
   - The Invaders
   - The People From Across the Sea
+  - Kestrinic
 ---
 The Kestrina are another people in the world, from across the [[Fog Ocean|Ocean]]. The arrived in Llimarn two years ago in 1726 c.e., but relationships quickly deteriorated. By 1727 c.e., they had taken over the [[Polaru Peninsula]], and set up multiple forts such as [[Fornimar on Von]].
 
