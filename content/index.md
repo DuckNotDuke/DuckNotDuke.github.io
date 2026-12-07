@@ -21,7 +21,7 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 > >![[South Rain 88x31.png]]
 > >`<a href="https://southrain.net"><img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;"></a>`
 
-> [!note]- Changelog
+> [!quote]- Changelog
 > ![[Changelog]]
 <iframe width="100%" height="450" src="https://southrain.atabook.org" style="border: none;"></iframe>
 ---
