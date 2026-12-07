@@ -1,3 +1,7 @@
+---
+tags:
+  - WIP
+---
 # Overview
 When worldbuilding Llimarn clothing, I have had two main influences from medieval Great Britain and Asian (specifically Japanese and Chinese) clothing. Mid Llimarn outdoor clothing is made up of the following parts:
 - Rainproof [[Alpaca]] cloaks
