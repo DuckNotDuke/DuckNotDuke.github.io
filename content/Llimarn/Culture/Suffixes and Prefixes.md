@@ -23,4 +23,4 @@ These are the suffixes/prefixes I use to help make names for places.
 6. Mer: Fog.
 7. Kest: Settlement.
 ### Banned Combos for the Kestrinic People
-1. Th, as in non voiced version, as in theater. Instead, use "k," so theater would become keater.
+1. Th, as in non voiced version, as in theater. Instead, use "k," so *theater* would become *keater*.

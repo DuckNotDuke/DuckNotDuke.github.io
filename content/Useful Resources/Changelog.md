@@ -15,7 +15,7 @@ banner: none
 - Put all "Questions to Answer" and other WIP content into a "Author's Notes" callout at the end of an article.
 - Fixed typos in various articles.
 - Added the article [[The True Sea]].
-- Added the new article [[Equipment in Llimarn]], and the [[Kestrina]] people now have guns.
+- Added the new article [[Equipment Materials in Llimarn]], and the [[Kestrina]] people now have guns.
 - Added article [[The Shiltono]].
 - Added article [[The Tocoimar|Tocoimar]].
 - Named the main country: [[Alorvon]].
@@ -23,3 +23,5 @@ banner: none
 - Explained how fog boats work in the article [[The Fog Ocean|Fog Sea]].
 - Added the article [[The Afterlife In Llimarn]].
 - Added the article [[Burials in Llimarn]].
+- Fixed Tags and properly reassigned WIP and Stub tags.
+- Added the article on the god [[Rue]]
