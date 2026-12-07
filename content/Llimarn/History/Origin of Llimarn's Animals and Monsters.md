@@ -2,7 +2,7 @@
 World: Llimarn
 ---
 # The Story of Blessed Rain and Light
-Llimarn and the surrounding [[Fog Ocean|fog ocean]] are populated by many strange creatures, such as the [[Eagoosel]]. It is an open debate among scholars of how these creatures came to be, but religious texts show one main story.
+Llimarn and the surrounding [[The Fog Ocean|fog ocean]] are populated by many strange creatures, such as the [[Eagoosel]]. It is an open debate among scholars of how these creatures came to be, but religious texts show one main story.
 
 The story goes that when the fog rose and covered the world, it warped the creatures it enveloped, twisting and combining these creatures into horrible monstrosities. Survivors on the peaks all prayed to [[Rin]] and [[Rue]]. The sibling gods had pity and blessed the land with holy light and rain. All that was touched by this light and rain were purified, but stayed warped. All things quickly grew and changed to live in this new world. This holy rain and light went for 10 days and nights. All creatures who remained in the fog stayed monstrosities, while those that embraced Rin and Rue were blessed and forgiven.
 
