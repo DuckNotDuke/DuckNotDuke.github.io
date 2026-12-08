@@ -1,3 +1,5 @@
+This timeline is a work in progress and will be updated as I add more to this setting.
+
 >[!note] Current Era
 >### 0 c.e.
 >- The [[Origin of Llimarn's Animals and Monsters|10 days of holy rain and light]] begin and end, its beginning marking 0 c.e.

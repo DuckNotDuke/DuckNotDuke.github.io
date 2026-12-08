@@ -1,6 +1,5 @@
 ---
 tags:
-  - WIP
   - Stub
 banner_y: 50.0%
 ---

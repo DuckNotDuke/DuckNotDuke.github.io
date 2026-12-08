@@ -1,5 +1,5 @@
 ---
-banner_y: 50.0%
+banner_y: 49.7%
 tags:
   - WIP
 ---

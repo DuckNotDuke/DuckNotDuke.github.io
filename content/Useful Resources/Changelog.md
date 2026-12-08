@@ -2,6 +2,16 @@
 banner_y: 50.0%
 banner: none
 ---
+## December 7, 2026
+### Llimarn
+### New Articles
+- [[The Alpaca]]: Explains the Alpaca.
+- [[Animals in Llimarn]]: An article with a reference list of animals in Llimarn.
+#### Changes
+- Added "The Types of Hethsune" to the article [[Hethsune]].
+- Explained how the [[The Shiltono|Shiltono]] kills its prey by falling on it.
+### Notes
+I am considering expanding [[Suffixes and Prefixes]] into a miniature conlang. I am most likely going to at least add some rules of how these Suffixes/Prefixes can be combined. 
 ## December 6, 2026
 ### Site-Wide
 - Added [[Changelog]] to track changes.

@@ -1,6 +1,8 @@
 ---
 World: Llimarn
 banner_y: 50.0%
+tags:
+  - WIP
 ---
 These are the suffixes/prefixes I use to help make names for places.
 # [[Llimarn|Llimarnic]] Suffixes and Prefixes
