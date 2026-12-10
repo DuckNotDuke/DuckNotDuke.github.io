@@ -1,6 +1,7 @@
 ---
 tags:
   - Stub
+banner_y: 50.0%
 ---
 Llimarn is a region that used to be a single kingdom under the same name, that shattered into several kingdoms.
 
