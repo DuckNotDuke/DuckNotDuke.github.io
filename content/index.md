@@ -9,7 +9,7 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 > [!multi-column]
 > 
 > >[!info] About Me
-> >I started this site after I saw a video about the old internet revival. After multiple renamings of the site and false starts, I have finally created this! I am an avid TTRPG player, and I have worked on many worldbuilding projects. I hope you like the ones I share here.
+> >I started this site after I saw a video about the old internet revival. After multiple renamings of the site and false starts, I have finally created this! I am an avid TTRPG player, and I have worked on many worldbuilding projects. I hope you enjoy the projects I share here.
 >
 > >[!example] Good Starting Article
 > >1. [[Origin of Llimarn's Animals and Monsters]] - This article details a semi-mythical event that explains the origin of the fog sea, the Hethsune, the Amshu, and this worlds monsters.
@@ -37,8 +37,8 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 
 <a href="https://ourearthlystars.neocities.org/"><img src="https://southrain.net/images/ourearthlystars.png" alt="Our Earthly Stars" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
-<a href="https://www.mabsland.com/Adoption.html"><img src="https://southrain.net/images/Censor_NYRc.gif" alt="**Nyra:  (No Rating)**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
+<a href="https://www.mabsland.com/Adoption.html"><img src="https://southrain.net/images/censor_nyrc.gif" alt="**Nyra:  (No Rating)**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
-<a href="https://southrain.net"><img src="https://southrain.net/images/88x31AIFREE.png" alt="**AI Free Website Cause AI Art Is Not Art**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
+<a href="https://southrain.net"><img src="https://southrain.net/images/88x31aifree.png" alt="**AI Free Website Cause AI Art Is Not Art**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
 </div>
