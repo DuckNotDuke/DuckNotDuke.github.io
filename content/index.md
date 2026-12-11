@@ -25,7 +25,10 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 > ![[Changelog]]
 <iframe width="100%" height="450" src="https://southrain.atabook.org" style="border: none;"></iframe>
 
+*Tags? Icons? I don't know what to call these.*
 <div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
+
+<a href="https://southrain.net"><img src="https://southrain.net/images/88x31aifree.png" alt="**AI Free Website Cause AI Art Is Not Art**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
 <a href="https://sweetembed.neocities.org/" style="display:inline-flex; align-items:center; justify-content:center; width:88px; height:31px; background:#000; border:1px solid #0f0; color:#0f0; font-family:monospace; font-size:9px; text-decoration:none; box-sizing:border-box; text-align:center; line-height:10px;">BEST VIEWED<br>IN DARK</a>  
 
@@ -33,12 +36,17 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 
 <a href="https://sweetembed.neocities.org/" style="display:inline-flex; align-items:center; justify-content:center; width:88px; height:31px; background:#000; border:1px solid #555; color:#fff; font-family:monospace; font-size:9px; text-decoration:none; box-sizing:border-box;"><span style="color:red; margin-right:3px;">&hearts;</span> INDIE WEB</a> 
 
+<a href="https://www.mabsland.com/Adoption.html"><img src="https://southrain.net/images/censor_nyrc.gif" alt="**Nyra:  (No Rating)**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
+
+</div>
+*Other Worlds To Explore*
+<div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
+
 <a href="https://the-selvan.neocities.org/"><img src="https://southrain.net/images/the-selvan.png" alt="The Selvan 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a> 
 
 <a href="https://ourearthlystars.neocities.org/"><img src="https://southrain.net/images/ourearthlystars.png" alt="Our Earthly Stars" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
-<a href="https://www.mabsland.com/Adoption.html"><img src="https://southrain.net/images/censor_nyrc.gif" alt="**Nyra:  (No Rating)**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
+<a href="https://moogleboogles.neocities.org/"><img src="https://southrain.net/images/moogleboogles.png" alt="Moogleboogles" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
-<a href="https://southrain.net"><img src="https://southrain.net/images/88x31aifree.png" alt="**AI Free Website Cause AI Art Is Not Art**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
 </div>

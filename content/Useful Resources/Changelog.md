@@ -4,6 +4,12 @@ banner: none
 ---
 ## December 9, 2026
 ### Site-Wide
+- [[index]]: Rearranged button wall.
+#### Notes
+I need to fix the Nyra button in the [[index]].
+- - -
+## December 9, 2026
+### Site-Wide
 - [[Changelog]]: Revised and reformatted old changelog entries.
 ### Llimarn
 #### New Articles

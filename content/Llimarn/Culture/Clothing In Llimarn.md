@@ -13,8 +13,8 @@ Hats are commonly worn in two pieces, a wool beanie like hat covered by a conica
 
 >[!note]- Author's Notes
 > # Questions I Need to Answer
-> - [ ] What are the differences between men's and women's clothing?
-> - [ ] What animal do they get leather from?
+> - [ ] What are the differences between men's and women's clothing? Are there major differences?
+> - [x] What animal do they get leather from?: The [[Animals in Llimarn|highland cattle]]!
 > - [ ] What are the clothing differences between regions?
 > - [ ] What do the people from across the sea's clothing look like?
-> - [ ] What type exactly type of hat are the beanie-like hats?
+> - [ ] What type exactly type of hat are the beanie-like hats, and what are they called?
