@@ -2,6 +2,7 @@
 tags:
   - WIP
 ---
+**HEY, STOP THERE. ARE YOU ONE OF MY PLAYERS? IF YES, DO NOT READ THIS ARTICLE!**
 # Llimarn Representation
 Rin is the god of the shepherds, the sun, and law. Rin is depicted as a non-[[Hethsune]] male in a [[#Yellow's Link to Rin|yellow cloak]], wearing a birch wood mask with a single eye etched in the center. Additionally, Rin wields a simple birch wood shepherd's hook.
 ## Rin's Link to Birch Trees
