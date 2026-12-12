@@ -2,6 +2,8 @@
 title: Welcome to South Rain
 banner_y: 50.0%
 ---
+![[srbanner-dithered.png|890]]
+
 Welcome traveler!
 
 On this site I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a medieval setting that takes place on a section of a mountain range over a sea of warping and lethal fog. 
