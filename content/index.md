@@ -25,7 +25,7 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 
 > [!quote]- Changelog
 > ![[Changelog]]
-<iframe width="100%" height="450" src="https://southrain.atabook.org" style="border: none;"></iframe>
+<iframe width="100%" height="600" src="https://southrain.atabook.org" style="border: none;"></iframe>
 
 *Tags? Icons? I don't know what to call these.*
 <div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
