@@ -8,6 +8,7 @@ aliases:
   - Monsoon Rise
   - Monsoon Fall
 banner_y: 50.0%
+socialDescription: "'\"For 140 days, allegiance is forgotten, but so is strife and war. All that is left is the endless, unforgiving downpour.\"  - Village Elder of Nilomest'"
 ---
  While this world is similar to Earth in length of day, its years are substantially longer, being 560 days long. A single season is 140 days. There are 15 months of 28 days, followed by a monthless period of 140 days that covers [[#The Seasons|Monsoon]]. The week is still seven days long, and humans develop at the same rate as on earth.
 
@@ -16,7 +17,7 @@ banner_y: 50.0%
 >$LYA=EYA\times\frac{560}{365}$
 >$EYA=LYA\times\frac{365}{560}$
 # The Monthless Season
->"For 140, allegiance is forgotten, but so is strife and war. All that is left is the endless, unforgiving downpour."  - Village Elder of [[Nilomest]]
+>"For 140 days, allegiance is forgotten, but so is strife and war. All that is left is the endless, unforgiving downpour."  - Village Elder of [[Nilomest]]
 
 Due to it being overcast for all of [[#The Seasons|Monsoon]], it becomes easy to lose track of the day. Therefor, time and dates become fuzzy making it futile to track months or days. Events that happen during Monsoon are usually dated as early, middle, or late monsoon, or just simply as Monsoon. Monsoon contains near constant heavy rainfall, making travel between even close by settlements a death wish. This lack of travel makes it so during monsoon season countries cease to exist in any meaningful way.
 ## The Rise of Confederacies
