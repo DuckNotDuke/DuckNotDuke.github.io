@@ -2,6 +2,15 @@
 banner_y: 50.0%
 banner: none
 ---
+## December 14, 2026
+### Llimarn
+#### New Articles
+- [[Llimarn]]: Defines the area of Llimarn.
+#### Changes
+- [[Time In Llimarn]]: Renamed from "The Four Seasons in Llimarn," and added additional content.
+- [[Timeline]]: Realigned [[Nilomest]] dates with new length of year.
+- Renamed "Landmarks" folder to "Places."
+- - -
 ## December 9, 2026
 ### Site-Wide
 - [[index]]: Rearranged button wall.
