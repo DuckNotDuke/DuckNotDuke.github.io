@@ -16,8 +16,7 @@ banner_y: 50.0%
 >$LYA=EYA\times\frac{365}{560}$
 >$EYA=LYA\times\frac{560}{365}$
 # The Monthless Season
->"For 140, allegiance is forgotten, but so is strife and war. All that is left is the endless, unforgiving downpour." 
->- Village Elder of [[Nilomest]]
+>"For 140, allegiance is forgotten, but so is strife and war. All that is left is the endless, unforgiving downpour."  - Village Elder of [[Nilomest]]
 
 Due to it being overcast for all of [[#The Seasons|Monsoon]], it becomes easy to lose track of the day. Therefor, time and dates become fuzzy making it futile to track months or days. Events that happen during Monsoon are usually dated as early, middle, or late monsoon, or just simply as Monsoon. Monsoon contains near constant heavy rainfall, making travel between even close by settlements a death wish. This lack of travel makes it so during monsoon season countries cease to exist in any meaningful way.
 ## The Rise of Confederacies
@@ -25,10 +24,7 @@ Because a centralized country would be unable to maintain law and order during [
 ## Calendar Realignment
 When the [[#The Seasons|Monsoon]] finally breaks and the sky clears, astronomers around Llimarn do calculations on the star and sun, finding out what the dat is. What the number is of the date and how early or late the Monsoon broke has superstitions around them.
 ## The Rush of Messengers
->[!multi-column]
->During Monsoon, all settlements in there isolated state become breading ground for coops and other political strife. After the rain breaks, all the tows send out messengers to ask for aid, reestablish alliances, and to tell their version of what happened during Monsoon first. Some also use Monsoon as a chance to prepare for becoming independent, during Monsoon break's frantic rush of messengers declare that independence. This is what happened in 1727, when the [[Imashu Confederacy]] declared independence from [[Alorvon]]. This is also what happened, though larger scale, with the shattering of the [[Llimarn|Llimarn Confederacy]], which broke into several smaller confederacies such as [[Alorvon]].
->
->![[Rain on the Ground.jpg]]
+During Monsoon, all settlements in there isolated state become breading ground for coops and other political strife. After the rain breaks, all the tows send out messengers to ask for aid, reestablish alliances, and to tell their version of what happened during Monsoon first. Some also use Monsoon as a chance to prepare for becoming independent, during Monsoon break's frantic rush of messengers declare that independence. This is what happened in 1727, when the [[Imashu Confederacy]] declared independence from [[Alorvon]]. This is also what happened, though larger scale, with the shattering of the [[Llimarn|Llimarn Confederacy]], which broke into several smaller confederacies such as [[Alorvon]].
 # The Seasons
 Llimarn has four unique seasons. I plan to later make some unique names to with them. These four seasons are as follows. 
 - **Monsoon Fall:** Temperatures rise, going from Monsoon's cold rainy weather around 40 degrees Fahrenheit to Drizzle's 80. Rain levels drop, and the planting season begins.
