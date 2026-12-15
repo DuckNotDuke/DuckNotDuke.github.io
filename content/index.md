@@ -13,15 +13,16 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 > >[!info] About Me
 > >I started this site after I saw a video about the old internet revival. After multiple renamings of the site and false starts, I have finally created this! I am an avid TTRPG player, and I have worked on many worldbuilding projects. I hope you enjoy the projects I share here.
 >
-> >[!example] Good Starting Article
-> >1. [[Origin of Llimarn's Animals and Monsters]] - This article details a semi-mythical event that explains the origin of the fog sea, the Hethsune, the Amshu, and this worlds monsters.
-> >2. [[Clothing In Llimarn]] - This article goes over the common clothing in Llimarn, such as Polmap hats.
-> >3. [[Monsoon Grass]] - This article documents a common plant in Llimarn, or more specifically, two plants with a symbiotic relationship under the umbrella term of "Monsoon Grass."
->
 > >[!tip] 88x31
 > >Heres a 88x31 button for you if you ever want to link to my site. Please host the image on your own site!
 > >![[South Rain 88x31.png]]
 > >`<a href="https://southrain.net"><img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;"></a>`
+
+>[!example]- Good Starting Articles
+>1. [[Origin of Llimarn's Animals and Monsters]] - This article details a semi-mythical event that explains the origin of the fog sea, the Hethsune, the Amshu, and this worlds monsters.
+>2. [[Clothing In Llimarn]] - This article goes over the common clothing in Llimarn, such as Polmap hats.
+>3. [[Monsoon Grass]] - This article documents a common plant in Llimarn, or more specifically, two plants with a symbiotic relationship under the umbrella term of "Monsoon Grass."
+>4. [[Time In Llimarn]] - This article explains how the length of the year and the endless downpour of Monsoon has effected the world.
 
 > [!quote]- Changelog
 > ![[Changelog]]
