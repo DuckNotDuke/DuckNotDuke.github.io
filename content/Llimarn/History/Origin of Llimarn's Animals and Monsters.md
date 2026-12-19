@@ -1,5 +1,5 @@
 ---
-World: Llimarn
+World:
 ---
 # The Story of Blessed Rain and Light
 Llimarn and the surrounding [[The Fog Ocean|fog ocean]] are populated by many strange creatures, such as the [[Eagoosel]]. It is an open debate among scholars of how these creatures came to be, but religious texts show one main story.

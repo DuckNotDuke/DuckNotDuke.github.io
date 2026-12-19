@@ -1,7 +1,7 @@
 ---
 tags:
   - WIP
-World: Llimarn
+World:
 aliases:
   - Monsoon
   - Drizzle

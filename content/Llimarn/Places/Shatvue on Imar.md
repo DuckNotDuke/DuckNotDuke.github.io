@@ -5,7 +5,7 @@ Population: ~2800
 SIze: Town
 Allegiance:
 Region:
-World: Llimarn
+World:
 banner_y: 50.0%
 ---
 >[!info] Overview

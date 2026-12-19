@@ -4,7 +4,7 @@ aliases:
   - Toxic Fog
   - Ocean
   - Fog Ocean
-World: Llimarn
+World:
 ---
 Around one and a half thousand years ago, an ocean of fog of unknown origin formed and rose over several years, covering the whole world in fog. This fog warped (see [[Origin of Llimarn's Animals and Monsters]]) and choked all that it covered. Many fled into the mountain peaks, massive, and gradual, to a point where you can barely tell you are on a mountain.
 

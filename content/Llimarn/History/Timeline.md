@@ -1,3 +1,7 @@
+---
+tags:
+  - WIP
+---
 This timeline is a work in progress and will be updated as I add more to this setting. For this timeline scale to make a bit more sense I suggest you read [[Time In Llimarn]]
 
 >[!note] Current Era

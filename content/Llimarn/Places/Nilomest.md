@@ -3,9 +3,10 @@ Population: ~600
 SIze: Village
 Allegiance:
 Region:
-World: Llimarn
+World:
 tags:
   - WIP
+unlisted:
 ---
 >**Settlement Name:** Nilomest
 >**Geographical Location:** High in the mountains next to a cliff.

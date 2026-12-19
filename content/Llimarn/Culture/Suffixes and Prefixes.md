@@ -1,5 +1,5 @@
 ---
-World: Llimarn
+World:
 banner_y: 50.0%
 tags:
   - WIP
