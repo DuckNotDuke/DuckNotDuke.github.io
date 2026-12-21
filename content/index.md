@@ -33,6 +33,7 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 <div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
 <a href="https://www.mabsland.com/Adoption.html"><img src="https://southrain.net/images/buttons/censor_nyrc.png" alt="**Nyra:  (No Rating)**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 </div>
+
 *Related*
 <div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
 
@@ -45,5 +46,6 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 <a href="https:///garblegarden.neocities.org/"><img src="https://southrain.net/images/buttons/garblegarden.png" alt="Moogleboogles" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
 </div>
+
 *Neighbors*
 I don't have any at the moment! If you want to do a button swap, please say do in my guestbook!
