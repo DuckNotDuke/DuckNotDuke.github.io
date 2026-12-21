@@ -1,3 +1,7 @@
+---
+tags:
+  - WIP
+---
 Koth is the god of arcane magic, bad fate, weaving, forbidden knowledge, and the fog. She reigns in [[The Afterlife In Llimarn|Nilformar]], and sometimes roams the [[The Fog Ocean|Fog Sea]]. She is said to know everything, but is unable to share this knowledge without receiving an equally valuable thing back, which has made her go mad. She knows all peoples end, even the other gods, yet she can not say. If you can't afford a clear prophecy, then you can pay less for a prophecy or knowledge cloaked in metaphor. Koth does not necessarily take money as payment, as she more often takes things that those making a deal with her value over all else. A memory, their voice, their humanity, the possibilities are endless. Koth has two common depictions:
 1. The Weaver: In this depiction, Koth is shown as a [[Amshu|non-Amshu]] human draped in a blue shawl, connected to a spinning wheel and sprawling out as far as the eye can see.
 2. The Giant of the Fog: Her second depiction is that of a massive cloaked figure made out of fog, with glowing blue eyes and many [[Amshu]] traits, such as antlers, goat horns, and bear claws, all in one. Most of the time this depiction has no mouth.
