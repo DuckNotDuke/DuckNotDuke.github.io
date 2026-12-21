@@ -6,7 +6,7 @@ banner_y: 50.0%
 
 Welcome traveler!
 
-On this site I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a medieval setting that takes place on a section of a mountain range over a sea of warping and lethal fog. Also, duck AI! I removed the 88x31 button below that used to say "AI free," but I want it to be clear that AI sucks!
+On this site I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a medieval setting that takes place on a section of a mountain range over a sea of warping and lethal fog.
 
 > [!multi-column]
 > 
@@ -29,11 +29,11 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 > ![[Changelog]]
 <iframe width="100%" height="630" src="https://southrain.atabook.org" style="border: none;"></iframe>
 
+*Cool*
 <div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
 <a href="https://www.mabsland.com/Adoption.html"><img src="https://southrain.net/images/buttons/censor_nyrc.png" alt="**Nyra:  (No Rating)**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 </div>
-###### Other Worlds To Explore
-*Cool Sites*
+*Related*
 <div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
 
 <a href="https://the-selvan.neocities.org/"><img src="https://southrain.net/images/buttons/the-selvan.png" alt="The Selvan 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a> 

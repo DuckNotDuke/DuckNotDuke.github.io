@@ -256,7 +256,9 @@ plugins:
     options:
       links:
         GitHub: https://github.com/DuckNotDuke/DuckNotDuke.github.io
-        © 2026 South Rain Press. All rights reserved.: https://ducknotduke.github.io/
+        Neocities Gateway: https://southrain.neocities.org/
+        © 2026 South Rain Press. All rights reserved.: https://southrain.net
+        All the text on this site was proudly made by a human being! Duck AI!: https://southrain.net
     layout:
       position: footer
       priority: 50
