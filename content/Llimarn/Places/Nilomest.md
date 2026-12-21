@@ -10,10 +10,10 @@ unlisted:
 ---
 >**Settlement Name:** Nilomest
 >**Geographical Location:** High in the mountains next to a cliff.
->**Main Purpose:** As a mining settlemnt.
+>**Main Purpose:** As a mining settlement.
 >**Main Export:** Iron and other metals.
 
-Nilomest as a village formed around an iron mine, which was resonantly closed due to a [[Origin of Llimarn's Animals and Monsters|monster from the fog]] that was removed by a strange group of vagabonds passing by. The local master blacksmith also sells in this villages black market his "special" mushrooms. Nilomest is ruled by a greedy nobel family who live plush lives in their large house on the cliff above the mines, looking over the fading town below.
+Nilomest as a village formed around an iron mine, which was resonantly closed due to a [[Origin of Llimarn's Animals and Monsters|monster from the fog]] that was removed by a strange group of vagabonds passing by. The local master blacksmith also sells in this villages black market his "special" mushrooms. Nilomest is ruled by a greedy noble family who live plush lives in their large house on the cliff above the mines, looking over the fading town below.
 # Theming
 ## Lay of the Land
 Nilomest resides high up in the mountain, at the base of a cliff, which the mines enter into.

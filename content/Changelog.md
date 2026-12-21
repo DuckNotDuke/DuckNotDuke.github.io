@@ -2,6 +2,31 @@
 banner_y: 50.0%
 banner: none
 ---
+## December 21, 2026
+### Site-Wide
+- [Neocities Redirect](https://southrain.neocities.org/): Made the automatic redirect into a site gateway.
+### Llimarn
+#### New Articles
+- [[Ancients]]
+- [[The Three Siblings]]
+- [[Pure Humans]]
+- [[Divarnal Falls]]
+- [[The Weave of Fate]]
+- [[Koth]]
+- [[Pom]]
+- [[Brownleaf Fox]]
+- [[Long-Tail Racoon]]
+#### Changes
+- Various Articles: 
+	- Typo fixes and slight sentence structure changes.
+	- Fixed all c.e. to CE. I have been spelling that wrong for far to long!
+- [[Names in Llimarn]]: Added true name section that details Llimarn's mortal magic.
+- [[The Afterlife In Llimarn]]: Moved inspiration section to an Author's Notes callout.
+- [[Rue]]: Made the domain list a bit less repeating and added a myth about the net.
+- [[Timeline]]: Added the abondoning of the [[Divarnal Falls]] Monastery.
+#### Notes
+I am going to try to make the Quartz 5 site look more like my handmade Neocities gateway. Thank you dollcrds for making [a great tutorial](https://www.youtube.com/watch?v=aPfEn1JXOUk)!
+- - -
 ## December 14, 2026
 ### Llimarn
 #### New Articles
