@@ -29,11 +29,6 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 > ![[Changelog]]
 <iframe width="100%" height="630" src="https://southrain.atabook.org" style="border: none;"></iframe>
 
-*Cool*
-<div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
-<a href="https://www.mabsland.com/Adoption.html"><img src="https://southrain.net/images/buttons/censor_nyrc.png" alt="**Nyra:  (No Rating)**" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
-</div>
-
 *Related*
 <div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
 
