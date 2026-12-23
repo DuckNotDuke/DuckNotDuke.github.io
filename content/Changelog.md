@@ -2,6 +2,10 @@
 banner_y: 50.0%
 banner: none
 ---
+## December 23, 2026
+### Site-Wide
+- [Neocities Redirect](https://southrain.neocities.org/): Added new 88x31 buttons and removed tags.
+- - -
 ## December 21, 2026
 ### Site-Wide
 - [Neocities Redirect](https://southrain.neocities.org/): Made the automatic redirect into a site gateway.

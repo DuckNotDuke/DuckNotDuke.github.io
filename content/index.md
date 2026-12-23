@@ -17,7 +17,7 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 > >[!tip] 88x31
 > >Heres a 88x31 button for you if you ever want to link to my site. Please host the image on your own site!
 > >![[South Rain 88x31.png]]
-> >`<a href="https://southrain.net"><img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;"></a>`
+> >`<a href="https://southrain.net"><img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;" title="SouthRain"></a>`
 
 >[!example] Good Starting Articles
 >1. [[Origin of Llimarn's Animals and Monsters]] - This article details a semi-mythical event that explains the origin of the fog sea, the Hethsune, the Amshu, and this worlds monsters.
@@ -32,19 +32,17 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 *Other Cool Sites!*
 <div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
 
-<a href="https://the-selvan.neocities.org/"><img src="https://southrain.net/images/buttons/the-selvan.png" alt="The Selvan 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a> 
+<a href="https://the-selvan.neocities.org/"><img src="https://southrain.net/images/buttons/the-selvan.png" alt="The Selvan 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;" title="The Selvan"></a> 
 
-<a href="https://ourearthlystars.neocities.org/"><img src="https://southrain.net/images/buttons/ourearthlystars.png" alt="Our Earthly Stars" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
+<a href="https://ourearthlystars.neocities.org/"><img src="https://southrain.net/images/buttons/ourearthlystars.png" alt="Our Earthly Stars" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;" title="Our Earthly Stars"></a>
 
-<a href="https://moogleboogles.neocities.org/"><img src="https://southrain.net/images/buttons/moogleboogles.png" alt="Moogleboogles" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
+<a href="https://moogleboogles.neocities.org/"><img src="https://southrain.net/images/buttons/moogleboogles.png" alt="Moogleboogles" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;" title="MOOGLE & BOOGLES"></a>
 
-<a href="https:///garblegarden.neocities.org/"><img src="https://southrain.net/images/buttons/garblegarden.png" alt="garblegarden" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
+<a href="https:///garblegarden.neocities.org/"><img src="https://southrain.net/images/buttons/garblegarden.png" alt="garblegarden" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;" title="GarbleGarden"></a>
 
-<a href="https://picknnix.neocities.org/"><img src="https://southrain.net/images/buttons/button-picknnix.png" alt="picknnix" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
+<a href="https://picknnix.neocities.org/"><img src="https://southrain.net/images/buttons/button-picknnix.png" alt="picknnix" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;" title="picknnix"></a>
 
-<a href="https://picknnix.neocities.org/" title="picknnix"><img class="stampimg" src="https://southrain.net/images/buttons/button-picknnix.png" alt="picknnix"></a>
-
-<a href="https://warpthedragon.art/" title="WarpTheDragon's Critter Menagerie!"><img class="stampimg" src="https://warpthedragon.art/warp88x31.png" alt="WarpTheDragon"></a>
+<a href="https://warpthedragon.art/"><img src="https://warpthedragon.art/warp88x31.png" alt="WarpTheDragon" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;" title="WarpTheDragon's Critter Menagerie!"></a>
 
 </div>
 
