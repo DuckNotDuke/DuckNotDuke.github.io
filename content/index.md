@@ -38,7 +38,9 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 
 <a href="https://moogleboogles.neocities.org/"><img src="https://southrain.net/images/buttons/moogleboogles.png" alt="Moogleboogles" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
-<a href="https:///garblegarden.neocities.org/"><img src="https://southrain.net/images/buttons/garblegarden.png" alt="Moogleboogles" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
+<a href="https:///garblegarden.neocities.org/"><img src="https://southrain.net/images/buttons/garblegarden.png" alt="garblegarden" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
+
+<a href="https://picknnix.neocities.org/"><img src="https://southrain.net/images/buttons/button-picknnix.png" alt="picknnix" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
 </div>
 
