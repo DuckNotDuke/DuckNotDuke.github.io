@@ -4,7 +4,14 @@ banner: none
 ---
 ## December 23, 2026
 ### Site-Wide
-- [Neocities Redirect](https://southrain.neocities.org/): Added new 88x31 buttons and removed tags.
+- [[index]]:
+	- [Neocities Redirect](https://southrain.neocities.org/): Added new 88x31 buttons and removed tags.
+	- Changed "Welcome traveler!" to "Hello there!"
+### Llimarn
+#### New Articles
+- [[The Ruet]]
+#### Changes
+- [[Rue]], [[Pom]], & [[Koth]]: Fixed non-Amshu to non-Hethsune.
 - - -
 ## December 21, 2026
 ### Site-Wide
