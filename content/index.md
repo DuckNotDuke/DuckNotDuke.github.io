@@ -44,6 +44,8 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 
 <a href="https://warpthedragon.art/"><img src="https://warpthedragon.art/warp88x31.png" alt="WarpTheDragon" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;" title="WarpTheDragon's Critter Menagerie!"></a>
 
+<a href="https://uintie.neocities.org/"><img src="https://southrain.net/images/buttons/uintiebutton.gif" alt="Uintie" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;" title="Uintie"></a>
+
 </div>
 
 *Neighbors*
