@@ -42,6 +42,8 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 
 <a href="https://picknnix.neocities.org/"><img src="https://southrain.net/images/buttons/button-picknnix.png" alt="picknnix" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;"></a>
 
+<a href="https://picknnix.neocities.org/" title="picknnix"><img class="stampimg" src="https://southrain.net/images/buttons/button-picknnix.png" alt="picknnix"></a>
+
 <a href="https://warpthedragon.art/" title="WarpTheDragon's Critter Menagerie!"><img class="stampimg" src="https://warpthedragon.art/warp88x31.png" alt="WarpTheDragon"></a>
 
 </div>
