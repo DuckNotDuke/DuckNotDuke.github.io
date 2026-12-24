@@ -9,7 +9,7 @@ banner: none
 	- Changed "Welcome traveler!" to "Hello there!"
 ### Llimarn
 #### New Articles
-- [[The Ruet]]
+- [[The Rueta]]
 #### Changes
 - [[Rue]], [[Pom]], & [[Koth]]: Fixed non-Amshu to non-Hethsune.
 - - -

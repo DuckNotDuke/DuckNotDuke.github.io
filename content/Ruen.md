@@ -1,1 +1,0 @@
-The Ruet are a non-[[Amshu]] ri
