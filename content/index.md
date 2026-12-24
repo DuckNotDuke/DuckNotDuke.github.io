@@ -12,7 +12,7 @@ On this site I am currently documenting a world/setting of my creation: Llimarn.
 > 
 > >[!info] About Me
 > >I started this site after I saw a video about the old internet revival. After multiple renamings of the site and false starts, I have finally created this! I am an avid TTRPG player, and I have worked on many worldbuilding projects. I hope you enjoy the projects I share here.
-> >![[pilot.png|100]] This is Pilot, a little crochet [[The Rueta|Ruet]]!
+> >![[pilot.png|100]] This is Pilot, a little crochet [[Rueta|Ruet]]!
 >
 > >[!tip] 88x31
 > >Heres a 88x31 button for you if you ever want to link to my site. Please host the image on your own site!
