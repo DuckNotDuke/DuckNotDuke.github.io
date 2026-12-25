@@ -8,8 +8,13 @@ Happy X-mas everyone! As a gift to myself, I have **FINALLY** decided how fog bo
 #### New Articles
 - [[Rueta]]: For reals this time, I left Rueta unpublished by accident!
 - [[Fog-Lung]]
+- [[Magic In Llimarn]]
+- [[Celestial]]
+- [[Divination in Llimarn]]
 #### Changes
 - [[The Fog Ocean]]: Decided how fog boats work.
+- [[Names in Llimarn]]: Gave the stuff on true names its own article, [[Magic In Llimarn]]
+- [[Suffixes and Prefixes]]: New suffixes and prefixes, as well as a new rule for the [[Llimarn|Llimarnic people]], added.
 - - -
 ## December 23, 2026
 ### Site-Wide

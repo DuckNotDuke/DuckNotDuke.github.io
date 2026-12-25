@@ -22,3 +22,4 @@ This timeline is a work in progress and will be updated as I add more to this se
 >- The [[Kestrina]] invade and take control of the [[The Polaru Peninsula]].
 >- At Monsoon break the [[Imashu Confederacy]] declared independence from [[Alorvon]].
 >### 1728 CE (Current Year)
+>[[Fornimer on Von]] formed a month in.
