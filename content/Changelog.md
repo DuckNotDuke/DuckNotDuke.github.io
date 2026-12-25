@@ -2,6 +2,15 @@
 banner_y: 50.0%
 banner: none
 ---
+## December 25, 2026
+Happy X-mas everyone! As a gift to myself, I have **FINALLY** decided how fog boats work!
+### Llimarn
+#### New Articles
+- [[Rueta]]: For reals this time, I left Rueta unpublished by accident!
+- [[Fog-Lung]]
+#### Changes
+- [[The Fog Ocean]]: Decided how fog boats work.
+- - -
 ## December 23, 2026
 ### Site-Wide
 - [[index]]:
@@ -9,7 +18,7 @@ banner: none
 	- Changed "Welcome traveler!" to "Hello there!"
 ### Llimarn
 #### New Articles
-- [[Rueta]]
+- [[Rueta]]: For reals this time, I left it unpublished on acedent.
 #### Changes
 - [[Rue]], [[Pom]], & [[Koth]]: Fixed non-Amshu to non-Hethsune.
 - - -
