@@ -11,6 +11,7 @@ Happy X-mas everyone! As a gift to myself, I have **FINALLY** decided how fog bo
 - [[Magic In Llimarn]]
 - [[Celestial]]
 - [[Divination in Llimarn]]
+- [[Spirits]]
 #### Changes
 - [[The Fog Ocean]]: Decided how fog boats work.
 - [[Names in Llimarn]]: Gave the stuff on true names its own article, [[Magic In Llimarn]]
