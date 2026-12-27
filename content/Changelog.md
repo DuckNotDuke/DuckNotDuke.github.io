@@ -5,10 +5,10 @@ banner: none
 ## December 25, 2026
 I hope everyone had a fabulous Xmas yesterday! 
 ### Site-Wide
-- No site-wide changes today so far.
+- No site-wide changes today.
 ### Llimarn
 #### New Articles
-- No new articles today so far.
+- No new articles today.
 #### Changes
 - Tags
 	- Added "Settlement" tag.
