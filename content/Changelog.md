@@ -17,6 +17,7 @@ I hope everyone had a fabulous Xmas yesterday!
 - [[Nilomest]]: Added `>[!info] Overview` to starting callout to make it standardized with the other settlements.
 - [[Suffixes and Prefixes]]: Added new Kestrinic suffixes and prefixes.
 - [[Divination in Llimarn]]: Expanded to have Ruelot, Pomlot, and Kothlot
+- [[Spirits|Spirit]]: Put into Nature folder (moved from not being in any folder at all).
 - - -
 ## December 25, 2026
 Happy Xmas everyone! As a gift to myself, I have **FINALLY** decided how fog boats work!
