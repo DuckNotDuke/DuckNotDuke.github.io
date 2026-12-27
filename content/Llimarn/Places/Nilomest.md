@@ -1,7 +1,6 @@
 ---
 tags:
   - WIP
-  - Settlement
 Population: ~600
 SIze: Village
 Allegiance: "[[Alorvon]]"

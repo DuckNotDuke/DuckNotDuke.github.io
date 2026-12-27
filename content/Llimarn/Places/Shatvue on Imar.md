@@ -6,7 +6,6 @@ SIze: Town
 Allegiance: "[[Alorvon]]"
 Sovereignty: "[[Alorvon]]"
 Region: "[[Llimarn]]"
-banner_y: 50.0%
 ---
 >[!info] Overview
 >**Settlement Name:** Shatvue on Imar
