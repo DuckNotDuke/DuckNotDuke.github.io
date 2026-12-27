@@ -1,13 +1,14 @@
 ---
-Population: ~600
-SIze: Village
-Allegiance:
-Region:
-World:
 tags:
   - WIP
-unlisted:
+  - Settlement
+Population: ~600
+SIze: Village
+Allegiance: "[[Alorvon]]"
+Sovereignty: "[[Alorvon]]"
+Region: "[[Llimarn]]"
 ---
+>[!info] Overview
 >**Settlement Name:** Nilomest
 >**Geographical Location:** High in the mountains next to a cliff.
 >**Main Purpose:** As a mining settlement.

@@ -18,7 +18,7 @@ These are the suffixes/prefixes I use to help make names for places.
 10. Nil: Hole.
 11. Rue: Rain.
 12. Nilpolm: A mine. A combination of Nil and Polm.
-13. Hol: Land/country. Sufix only, so for example, example-hol. It is pronounced like the word hall
+13. Hol: Land/country. Sufix only, so for example, example-hol. It is pronounced like the word hall.
 14. Lot: Mouth, speech, or voice.
 15. Vonlot: River mouth.
 ### Banned Combos for the Kestrinic People
@@ -32,5 +32,6 @@ These are the suffixes/prefixes I use to help make names for places.
 5. Von: River or body of water.
 6. Mer: Fog.
 7. Kest: Settlement.
+8. Kan: Land/country. Sufix only, so for example, example-hol.
 ### Banned Combos for the Kestrinic People
 1. Th, as in non voiced version, as in theater. Instead, use "k," so *theater* would become *keater*.

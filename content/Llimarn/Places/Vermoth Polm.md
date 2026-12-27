@@ -1,6 +1,11 @@
 ---
 tags:
   - WIP
+Population:
+SIze: Town
+Allegiance: "[[Alorvon]]"
+Sovereignty: "[[Alorvon]]"
+Region: "[[Llimarn]]"
 ---
 >[!info] Overview
 >**Settlement Name:** Vermoth Polm

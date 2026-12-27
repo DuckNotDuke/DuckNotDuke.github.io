@@ -3,9 +3,9 @@ tags:
   - WIP
 Population: ~2800
 SIze: Town
-Allegiance:
-Region:
-World:
+Allegiance: "[[Alorvon]]"
+Sovereignty: "[[Alorvon]]"
+Region: "[[Llimarn]]"
 banner_y: 50.0%
 ---
 >[!info] Overview
