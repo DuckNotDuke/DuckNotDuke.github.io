@@ -10,7 +10,7 @@ This article is a few reference lists for what animals exist in Llimarn. Many of
 - River Otter
 - Bear (similar to the real world "Andean (Spectacled) Bears")
 - Red Panda (live higher up in the mountains)
-- [[Long-Tail Racoon]]
+- [[Long-Tail Raccoon]]
 - Goat
 - Highland Cattle
 - Domesticated Dog

@@ -2,7 +2,7 @@
 tags:
   - WIP
 Population: ~600
-SIze: Village
+Size: Village
 Allegiance: "[[Alorvon]]"
 Sovereignty: "[[Alorvon]]"
 Region: "[[Llimarn]]"

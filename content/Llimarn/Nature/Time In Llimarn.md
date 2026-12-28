@@ -1,6 +1,5 @@
 ---
 tags:
-  - WIP
 World:
 aliases:
   - Monsoon

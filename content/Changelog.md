@@ -1,8 +1,47 @@
 ---
 banner_y: 50.0%
 banner: none
+SIze:
 ---
-## December 25, 2026
+## December 28, 2026
+### Notes
+**10 AM:** Today so far is just allot of typo fixes. I plan on adding a update to [[Names in Llimarn]] today. I am also considering making a blog subdomain of the site. Somewhere to write my thought process in making Llimarn, and talking about some future ideas of what I want to do with it, like this, just not hidden in the changelog.
+### Site-Wide
+- No site-wide changes today.
+### Llimarn
+#### New Articles
+- No new articles today.
+#### Changes
+- [[Vermoth Polm]]: Typo fix.
+	- itersecting > intersecting
+- [[Fornimer on Von]]: Typo fixes.
+	- bottem > bottom
+	- Younge > Young
+- [[Rue]]: Typo fix
+	- kindoms > kingdoms
+- [[The Weave of Fate]]: Typo fix.
+	- Betweem > Between
+- [[Long-Tail Raccoon]]: Typo fix in title.
+	- Racoon > Raccoon
+- [[Magic In Llimarn]]
+	- expilist >  explicit
+- [[Koth]]: Typo fix.
+	- withought > without
+
+- - -
+## December 27, 2026
+### Site-Wide
+- Changed the favicon to Pilot while i work on a pixel art or vector of the South Rain logo.
+- Changed text and bottom from "All the text on this site was proudly made by a human being! Duck AI!" to "All the text on this site was proudly made by a human being." to avoid confusion.
+### Llimarn
+#### New Articles
+- No new articles today.
+#### Changes
+- Fixed various typos over several articles.
+- [[The Fog Ocean]]: Added two sentences to end of "How Fog Boats Work" about how birch is not the only wood used for the hull of fog boats.
+- [[Hethsune]]: Added Author's Notes
+- - -
+## December 26, 2026v7xcv
 I hope everyone had a fabulous Xmas yesterday! 
 ### Site-Wide
 - No site-wide changes today.
@@ -59,7 +98,7 @@ Happy Xmas everyone! As a gift to myself, I have **FINALLY** decided how fog boa
 - [[Koth]]
 - [[Pom]]
 - [[Brownleaf Fox]]
-- [[Long-Tail Racoon]]
+- [[Long-Tail Raccoon]]
 #### Changes
 - Various Articles: 
 	- Typo fixes and slight sentence structure changes.
