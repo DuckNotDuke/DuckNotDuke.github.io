@@ -258,7 +258,7 @@ plugins:
         GitHub: https://github.com/DuckNotDuke/DuckNotDuke.github.io
         Neocities Gateway: https://southrain.neocities.org/
         © 2026 South Rain Press. All rights reserved.: https://southrain.net
-        All the text on this site was proudly made by a human being! Duck AI!: https://southrain.net
+        All the text on this site was proudly made by a human being.: https://southrain.net
     layout:
       position: footer
       priority: 50
@@ -284,7 +284,16 @@ plugins:
         - description
         - tags
         - aliases
-      excludedProperties: []
+        - Population
+        - Size
+        - Allegiance
+        - Sovereignty
+        - Region
+      excludedProperties:
+        - banner_y
+        - banner
+        - title
+        - socialDescription
       hidePropertiesView: false
       delimiters: ---
       language: yaml
