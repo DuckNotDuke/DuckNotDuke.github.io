@@ -14,12 +14,13 @@ configuration:
     - templates
     - .obsidian
   theme:
-    fontOrigin: googleFonts
+    fontOrigin: local
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
-      code: IBM Plex Mono
+        title: "Kawaii Stitch"
+        header: "starborn"
+        body: "pixel"
+        code: "pixel"
     colors:
       lightMode:
         light: "#faf8f8"
@@ -41,6 +42,9 @@ configuration:
         tertiary: "#84a59d"
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#b3aa0288"
+    fonts:
+        fontOrigin: local
+        title: "Kawaii Stitch"
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -57,7 +61,6 @@ plugins:
       theme:
         light: github-light
         dark: github-dark
-      keepBackground: false
     order: 20
   - source: "@quartz-community/obsidian-flavored-markdown"
     enabled: true
