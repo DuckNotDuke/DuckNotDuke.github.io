@@ -5,12 +5,17 @@ SIze:
 ---
 ## December 28, 2026
 ### Notes
-**10 AM:** Today so far is just allot of typo fixes. I plan on adding a update to [[Names in Llimarn]] today. I am also considering making a blog subdomain of the site. Somewhere to write my thought process in making Llimarn, and talking about some future ideas of what I want to do with it, like this, just not hidden in the changelog.
+Today so far is just a lot of typo fixes. I plan on adding a update to [[Names in Llimarn]] today. I am also considering making a blog subdomain of the site. Somewhere to write my thought process in making Llimarn, and talking about some future ideas of what I want to do with it, like this, just not hidden in the changelog.
 ### Site-Wide
 - No site-wide changes today.
+### Miscellaneous
+#### New Articles
+- [[World Concepts]]
+#### Changes
+- Changed this folder's name from "Useful Resources" to "Miscellaneous."
 ### Llimarn
 #### New Articles
-- No new articles today.
+- No new articles for Llimarn today.
 #### Changes
 - [[Vermoth Polm]]: Typo fix.
 	- itersecting > intersecting
@@ -27,7 +32,6 @@ SIze:
 	- expilist >  explicit
 - [[Koth]]: Typo fix.
 	- withought > without
-
 - - -
 ## December 27, 2026
 ### Site-Wide
