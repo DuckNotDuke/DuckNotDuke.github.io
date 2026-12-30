@@ -1,5 +1,5 @@
 ---
-title: Welcome to South Rain
+title: South Rain
 banner_y: 50.0%
 ---
 ![[srbanner-dithered.png|890]]
