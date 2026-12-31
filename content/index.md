@@ -2,7 +2,7 @@
 title: South Rain
 banner_y: 50.0%
 ---
-![[srbanner-dithered.png|890]]
+![[srbanner-dithered.png|1000]]
 
 <div class="outer"><div class="inner"></div></div>
 
@@ -29,9 +29,9 @@ banner_y: 50.0%
 <!-- Suggested Start -->
 
 <!-- 88x31 Start -->
-<div class="bgwide"><div class="in2wide"><div class="intro">suggested starting articles</div>
-<p>Heres a 88x31 button for you if you ever want to link to my site. Please host the image on your own site!</p>
-<img src="https://southrain.net/images/buttons/south-rain-88x31.png" alt="South Rain Button" style="border-radius: 0;">
+<div class="bgwide"><div class="in2wide"><div class="intro">my 88x31 button</div>
+<p>&nbsp;&nbsp;Heres my 88x31 button for you if you ever want to link to my site. Please host the image on your own site! <img src="https://southrain.net/images/buttons/south-rain-88x31.png" alt="South Rain Button" style="border-radius: 0;" align=left></p> 
+
 <pre><code>&lt;a href="https://southrain.net"&gt;&lt;img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;" title="SouthRain"&gt;&lt;/a&gt;</code></pre>
 </div></div>
 <!-- 88x31 Start -->
@@ -45,7 +45,7 @@ banner_y: 50.0%
 
 
 <!-- Buttons Start -->
-<p class="smallstar">Other Cool Sites!</p>
+## Other Cool Sites!
 <div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
 
 <a href="https://the-selvan.neocities.org/"><img src="https://southrain.net/images/buttons/the-selvan.png" alt="The Selvan 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block; text-decoration: none; border-bottom: none;" title="The Selvan"></a> 
@@ -64,7 +64,7 @@ banner_y: 50.0%
 
 </div>
 
-<p class="smallstar">Neighbors</p>
+## Neighbors
 <p style="color: white;">I don't have any at the moment! If you want to do a button swap, please say do in my guestbook!</p>
 <!-- Buttons End -->
 

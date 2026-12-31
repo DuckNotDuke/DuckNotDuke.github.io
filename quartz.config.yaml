@@ -42,9 +42,12 @@ configuration:
         tertiary: "#84a59d"
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#b3aa0288"
-    fonts:
-        fontOrigin: local
-        title: "Kawaii Stitch"
+  fonts:
+    fontOrigin: local
+    title: "Kawaii Stitch"
+    header: "starborn"
+    body: "pixel"
+    code: "pixel"
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -113,7 +116,7 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-community/quartz-fonts"
-    enabled: true
+    enabled: false
 
 # --------------- THEMES --------------- #
 
@@ -130,7 +133,7 @@ plugins:
     options:
       theme: tokyo-night
       mode: both
-      themeFonts: true
+      themeFonts: false
     order: 10
 
   - source: "@quartz-themes/core"
@@ -139,6 +142,7 @@ plugins:
       theme: catppuccin
       variation: mocha
       mode: both
+      themeFonts: false
 
 
 # --------------- THEMES --------------- #

@@ -5,6 +5,10 @@ SIze:
 ---
 ## December 30, 2026
 ### Site-Wide
+- Fonts: Changed all the fonts! I got it working! I never want to look at the f12 screen again!
+- - -
+## December 30, 2026
+### Site-Wide
 - [[index]]: Made major changes to lay out making it more similar to the [Neocities Gateway](https://southrain.neocities.org/). I am still working on getting the fonts to work.
 - - -
 ## December 28, 2026
@@ -49,7 +53,7 @@ Today so far is just a lot of typo fixes. I plan on adding a update to [[Names i
 - [[The Fog Ocean]]: Added two sentences to end of "How Fog Boats Work" about how birch is not the only wood used for the hull of fog boats.
 - [[Hethsune]]: Added Author's Notes
 - - -
-## December 26, 2026v7xcv
+## December 26, 2026
 I hope everyone had a fabulous Xmas yesterday! 
 ### Site-Wide
 - No site-wide changes today.

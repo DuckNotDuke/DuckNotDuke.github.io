@@ -11,37 +11,43 @@
 
 @font-face {
     font-family: "Kawaii Stitch";
-    src: url("static/fonts/KawaiiStitch.ttf") format("truetype");
+    src: url("/static/fonts/KawaiiStitch.ttf") format("truetype");
     font-display: swap;
 }
 
 @font-face {
     font-family: "Frighted";
-    src: url("static/fonts/Frighted.ttf") format("truetype");
+    src: url("/static/fonts/Frighted.ttf") format("truetype");
     font-display: swap;
 }
 
 @font-face {
     font-family: "Yipes";
-    src: url("static/fonts/Yipes.ttf") format("truetype");
+    src: url("/static/fonts/Yipes.ttf") format("truetype");
     font-display: swap;
 }
 
 @font-face {
     font-family: "Sake Moru";
-    src: url("static/fonts/SakeMoru-Regular.ttf") format("truetype");
+    src: url("/static/fonts/SakeMoru-Regular.ttf") format("truetype");
     font-display: swap;
 }
 
 @font-face {
     font-family: "pixel";
-    src: url("static/fonts/w95fa.woff") format("woff");
+    src: url("/static/fonts/w95fa.woff") format("woff");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "pixeltwo";
+    src: url("/static/fonts/OSPixelSans.ttf") format("truetype");
     font-display: swap;
 }
 
 @font-face {
     font-family: "starborn";
-    src: url("static/fonts/Starborn.ttf") format("truetype");
+    src: url("/static/fonts/Starborn.ttf") format("truetype");
     font-display: swap;
 }
 
@@ -76,11 +82,6 @@
  *  HTML content. To learn how to do something, just try searching Google for questions like
  *  "how to change link color." */
 
-body {
-    background-color: white;
-    color: black;
-    font-family: Verdana;
-}
 
 
 /* Use control+shift+r to reload a page to put modifications to style.css into action!" */
@@ -1433,3 +1434,90 @@ body {
              default-dark: '#'
 
                  */
+
+
+//
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+:root {
+    --font-text: "pixel", sans-serif !important;
+    --font-interface: "pixel", sans-serif !important;
+    --font-monospace: "pixel", monospace !important;
+    --bodyFont: "pixel", sans-serif !important;
+    --headerFont: "starborn", sans-serif !important;
+    --titleFont: "Kawaii Stitch", sans-serif !important;
+    --codeFont: "pixel", monospace !important;
+}
+
+html body,
+html body p,
+html body li,
+html body span,
+html body a,
+html body .popover {
+    font-family: "pixel", sans-serif !important;
+}
+
+html body h1,
+html body h2,
+html body h3,
+html body h4,
+html body h5,
+html body h6 {
+    font-family: "starborn", sans-serif !important;
+}
+
+html body .page-title,
+html body .page-title a {
+    font-family: "Kawaii Stitch", sans-serif !important;
+}
+
+html body code,
+html body pre {
+    font-family: "pixel", monospace !important;
+}
+
+html body h1:not(.article-title),
+html body h2:not(.page-title),
+html body h3:not(.section h3),
+html body h4,
+html body h5,
+html body h6,
+html body .article-title {
+    -webkit-text-stroke: 0.35px black;
+}
+
+html body .page-title,
+html body .page-title a {
+    -webkit-text-stroke: 0.10px white !important;
+}
