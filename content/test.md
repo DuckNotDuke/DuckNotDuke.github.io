@@ -12,7 +12,7 @@
 <!-- Intro Start -->
 <div class="bgwide"><div class="in2wide"><div class="intro">introduction</div>
 
-<p>This is my gateway to South Rain, my personal site were I will be sharing my worldbuilding. On South Rain I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a medieval setting that takes place on a section of a mountain range over a sea of warping and lethal fog.</p>
+<p> On this site I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a medieval setting that takes place on a section of a mountain range over a sea of warping and lethal fog.</p>
 </div></div>
 <!-- Intro End -->
 
@@ -24,13 +24,13 @@
 </div></div>
 <!-- Suggested Start -->
 
-<!-- Suggested Start -->
+<!-- 88x31 Start -->
 <div class="bgwide"><div class="in2wide"><div class="intro">suggested starting articles</div>
-<p><a href="https://southrain.net/llimarn/history/origin-of-llimarn's-animals-and-monsters#the-story-of-blessed-rain-and-light">Origin of Llimarn's Animals and Monsters</a> - This article details a semi-mythical event that explains the origin of the fog sea, the Hethsune, the Amshu, and this worlds monsters. - This article goes over the common clothing in Llimarn, such as Polmap hats.</p>
-<p><a href="https://southrain.net/llimarn/nature/monsoon-grass">Monsoon Grass</a> - This article documents a common plant in Llimarn, or more specifically, two plants with a symbiotic relationship under the umbrella term of "Monsoon Grass."</p>
-<p><a href="https://southrain.net/llimarn/nature/time-in-llimarn">Time In Llimarn</a> -  This article explains how the length of the year and the endless downpour of Monsoon has effected the world.</p>
+<p>Heres a 88x31 button for you if you ever want to link to my site. Please host the image on your own site!</p>
+> >![[South Rain 88x31.png]]
+<pre><code>&lt;a href="https://southrain.net"&gt;&lt;img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;" title="SouthRain"&gt;&lt;/a&gt;</code></pre>
 </div></div>
-<!-- Suggested Start -->
+<!-- 88x31 Start -->
 
 > [!quote]- Changelog
 > ![[Changelog]]
