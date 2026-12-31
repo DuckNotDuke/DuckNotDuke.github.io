@@ -1,9 +1,11 @@
+![[srbanner-dithered.png|890]]
+
 <div class="outer"><div class="inner"></div></div>
 
 <!-- Intro Start -->
-<div class="bg"><div class="in2 no-scroll"><div class="intro">introduction</div>
+<div class="bg"><div class="in2"><div class="intro">introduction</div>
 
-<p>This is my gateway to <a href="https://southrain.net/">South Rain</a>, my personal site were I will be sharing my worldbuilding. On South Rain I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a medieval setting that takes place on a section of a mountain range over a sea of warping and lethal fog. <a href="https://southrain.net">Click here to take a look around!~</a></p>
+<p>This is my gateway to South Rain, my personal site were I will be sharing my worldbuilding. On South Rain I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a medieval setting that takes place on a section of a mountain range over a sea of warping and lethal fog.</p>
 </div></div>
 <!-- Intro End -->
 
@@ -15,10 +17,11 @@
 </div></div>
 <!-- Suggested Start -->
 
-
+> [!quote]- Changelog
+> ![[Changelog]]
 
 <!-- Atabook Start -->
-<iframe width="100%" height="630" src="https://southrain.atabook.org" style="border: none;"></iframe>
+<iframe width="100%" height="700" src="https://southrain.atabook.org" style="border: none;"></iframe>
 <!-- Atabook End -->
 
 

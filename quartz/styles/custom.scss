@@ -33,7 +33,7 @@
     font-display: swap;
 }
 
-font-face {
+@font-face {
     font-family: "pixel";
     src: url("static/fonts/w95fa.woff") format("woff");
     font-display: swap;
@@ -110,40 +110,7 @@ html {
     color: #FFFFFF;
 }
 
-@font-face {
-    font-family: kawaii stitch;
-    src: url(https://southrain.neocities.org/fonts/Kawaii%20Stitch.ttf);
-}
 
-@font-face {
-    font-family: starborn;
-    src: url(https://southrain.neocities.org/fonts/Starborn.ttf);
-}
-
-@font-face {
-    font-family: pixel;
-    src: url(https://southrain.neocities.org/fonts/w95fa.woff?dl=0);
-}
-
-@font-face {
-    src: url(https://southrain.neocities.org/fonts/Frighted.ttf);
-    font-family: Frighted;
-}
-
-@font-face {
-    src: url(https://southrain.neocities.org/fonts/SakeMoru-Regular.ttf);
-    font-family: SakeMoru;
-}
-
-@font-face {
-    font-family:'yipes';
-    src: url(https://southrain.neocities.org/fonts/Yipes.ttf);
-}
-
-@font-face {
-    font-family:'fenotype';
-    src: url(https://southrain.neocities.org/fonts/02.10FEN.TTF);
-}
 
 
 .index-bar {
@@ -356,12 +323,12 @@ a:active {
     background: #24242E;
 
     /* vv for image background. remove if want plain */
-    background-image:url(backrounds/background-blue-8x8.png);
+    background-image: url("https://southrain.net/images/background-blue-8x8.png");
     background-repeat: repeat;
     background-size:cover;
 
     padding:10px; /* make number bigger/smaller for a bigger/smaller border */
-    width: 740px;
+    width: 665px;
     border:1px solid black;
     position: relative;
     margin-top:-8em;
@@ -376,12 +343,12 @@ a:active {
     background: #24242E;
 
     /* vv for image background. remove if want plain */
-    background-image:url(backrounds/background-blue-8x8.png);
+    background-image: url("https://southrain.net/images/background-blue-8x8.png");
     background-repeat: repeat;
     background-size:cover;
 
     padding:10px; /* make number bigger/smaller for a bigger/smaller border */
-    width: 856px;
+    width: 781px;
     border:1px solid black;
     margin-bottom: 10px
 }
@@ -393,8 +360,7 @@ a:active {
     color: #A5ACC6;
     padding:5px;
     border: 1px solid #cdd4f4;
-    width: 841px;
-    height:173px; /* set height to "height:fit-content;" to expand with text size */
+    width: 766px;
     overflow-y:auto; /* remove overflow if you don't want a scroll */
     box-shadow: inset 13px 0 6px -10px rgb(66 66 66 / 30%), inset -13px 0 6px -10px rgb(66 66 66 / 30%), inset 0 13px 6px -10px #f0f0f0, inset 0 0 0 -10px rgb(66 66 66 / 30%);
 }
@@ -430,7 +396,7 @@ a:active {
     color: #A5ACC6;
     padding:5px;
     border: 1px solid #cdd4f4;
-    width: 705px;
+    width: 630px;
     height:103px; /* set height to "height:fit-content;" to expand with text size */
     overflow-y:auto; /* remove overflow if you don't want a scroll */
     box-shadow: inset 13px 0 6px -10px rgb(66 66 66 / 30%), inset -13px 0 6px -10px rgb(66 66 66 / 30%), inset 0 13px 6px -10px #f0f0f0, inset 0 0 0 -10px rgb(66 66 66 / 30%);
