@@ -3,6 +3,10 @@ banner_y: 50.0%
 banner: none
 SIze:
 ---
+## December 30, 2026
+### Site-Wide
+- [[index]]: Made major changes to lay out making it more similar to the [Neocities Gateway](https://southrain.neocities.org/). I am still working on getting the fonts to work.
+- - -
 ## December 28, 2026
 ### Notes
 Today so far is just a lot of typo fixes. I plan on adding a update to [[Names in Llimarn]] today. I am also considering making a blog subdomain of the site. Somewhere to write my thought process in making Llimarn, and talking about some future ideas of what I want to do with it, like this, just not hidden in the changelog.

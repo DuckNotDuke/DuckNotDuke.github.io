@@ -39,9 +39,9 @@ banner_y: 50.0%
 > [!quote]- Changelog
 > ![[Changelog]]
 
-<!-- Atabook Start -->
-<iframe width="100%" height="700" src="https://southrain.atabook.org" style="border: none;"></iframe>
-<!-- Atabook End -->
+>[!note]- Guestbook
+><iframe width="100%" height="700" src="https://southrain.atabook.org" style="border: none;"></iframe>
+
 
 
 <!-- Buttons Start -->
