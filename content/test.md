@@ -27,7 +27,7 @@
 <!-- 88x31 Start -->
 <div class="bgwide"><div class="in2wide"><div class="intro">suggested starting articles</div>
 <p>Heres a 88x31 button for you if you ever want to link to my site. Please host the image on your own site!</p>
-> >![[South Rain 88x31.png]]
+<img src="https://southrain.net/images/buttons/south-rain-88x31.png" alt="South Rain Button" style="border-radius: 0;">
 <pre><code>&lt;a href="https://southrain.net"&gt;&lt;img src="https://yoursitehere.com/southrain88x31.png" alt="SouthRain.net 88x31 Button" height="31" width="88" style="image-rendering: pixelated; border-radius: 0; display: block;" title="SouthRain"&gt;&lt;/a&gt;</code></pre>
 </div></div>
 <!-- 88x31 Start -->
