@@ -1,0 +1,77 @@
+ content/Changelog.md                               | 177 [31m---------------------[m
+ content/Images/Birch Tree Eyes-Recovered.png       | Bin [31m27985[m -> [32m0[m bytes
+ content/Images/Birch Tree Eyes.jpeg                | Bin [31m36249[m -> [32m0[m bytes
+ content/Images/Eagoosel Drawing.png                | Bin [31m1071188[m -> [32m0[m bytes
+ content/Images/Flintlock Closeup.jpeg              | Bin [31m19158[m -> [32m0[m bytes
+ content/Images/Rain on the Ground.jpg              | Bin [31m264521[m -> [32m0[m bytes
+ content/Images/Rin Artwork.png                     | Bin [31m2519242[m -> [32m0[m bytes
+ content/Images/Rin Artwork.xcf                     | Bin [31m11097510[m -> [32m0[m bytes
+ content/Images/Sprite-0001.aseprite                | Bin [31m1404[m -> [32m0[m bytes
+ content/Images/Squarer.png                         | Bin [31m102724[m -> [32m0[m bytes
+ content/Images/background-blue-8x8.png             | Bin [31m92[m -> [32m0[m bytes
+ content/Images/buttons/88x31aifree.png             | Bin [31m385[m -> [32m0[m bytes
+ content/Images/buttons/South Rain 88x31.png        | Bin [31m799[m -> [32m0[m bytes
+ content/Images/buttons/button-picknnix.png         | Bin [31m3060[m -> [32m0[m bytes
+ content/Images/buttons/censor_nyrc.gif.png         | Bin [31m2576[m -> [32m0[m bytes
+ content/Images/buttons/garblegarden.png            | Bin [31m3025[m -> [32m0[m bytes
+ content/Images/buttons/moogleboogles.png           | Bin [31m3020[m -> [32m0[m bytes
+ content/Images/buttons/ourearthlystars.png         | Bin [31m1157[m -> [32m0[m bytes
+ content/Images/buttons/the-selvan.png              | Bin [31m5311[m -> [32m0[m bytes
+ content/Images/buttons/uintiebutton.gif            | Bin [31m41729[m -> [32m0[m bytes
+ content/Images/buttons/uintiebutton.png            | Bin [31m41729[m -> [32m0[m bytes
+ content/Images/matforgate.gif                      | Bin [31m216[m -> [32m0[m bytes
+ content/Images/pilot.png                           | Bin [31m2677935[m -> [32m0[m bytes
+ content/Images/srbanner-dithered.png               | Bin [31m51640[m -> [32m0[m bytes
+ content/Images/srbanner.png                        | Bin [31m102724[m -> [32m0[m bytes
+ content/Llimarn/Culture/Architecture in Llimarn.md |  11 [31m--[m
+ content/Llimarn/Culture/Burials in Llimarn.md      |   5 [31m-[m
+ content/Llimarn/Culture/Celestial.md               |   5 [31m-[m
+ content/Llimarn/Culture/Clothing In Llimarn.md     |  20 [31m---[m
+ content/Llimarn/Culture/Divination in Llimarn.md   |  27 [31m----[m
+ .../Culture/Equipment Materials in Llimarn.md      |  10 [31m--[m
+ content/Llimarn/Culture/Kestrina.md                |  17 [31m--[m
+ content/Llimarn/Culture/Koth.md                    |   9 [31m--[m
+ content/Llimarn/Culture/Magic In Llimarn.md        |  15 [31m--[m
+ content/Llimarn/Culture/Names in Llimarn.md        |  22 [31m---[m
+ content/Llimarn/Culture/Pom.md                     |   5 [31m-[m
+ content/Llimarn/Culture/Rin.md                     |  14 [31m--[m
+ content/Llimarn/Culture/Rue.md                     |   8 [31m-[m
+ content/Llimarn/Culture/Suffixes and Prefixes.md   |  37 [31m-----[m
+ .../Llimarn/Culture/The Afterlife In Llimarn.md    |  24 [31m---[m
+ content/Llimarn/Culture/The Three Siblings.md      |   5 [31m-[m
+ content/Llimarn/Culture/The Weave of Fate.md       |   1 [31m-[m
+ .../Origin of Llimarn's Animals and Monsters.md    |  12 [31m--[m
+ content/Llimarn/History/Timeline.md                |  25 [31m---[m
+ content/Llimarn/Nature/Amshu.md                    |   5 [31m-[m
+ content/Llimarn/Nature/Ancients.md                 |   5 [31m-[m
+ content/Llimarn/Nature/Animals in Llimarn.md       |  21 [31m---[m
+ content/Llimarn/Nature/Brownleaf Fox.md            |   8 [31m-[m
+ content/Llimarn/Nature/Eagoosel.md                 |   6 [31m-[m
+ content/Llimarn/Nature/Fog-Lung.md                 |   5 [31m-[m
+ content/Llimarn/Nature/Hethsune.md                 |  26 [31m---[m
+ content/Llimarn/Nature/Long-Tail Raccoon.md        |   5 [31m-[m
+ content/Llimarn/Nature/Monsoon Grass.md            |  18 [31m---[m
+ content/Llimarn/Nature/Pure Humans.md              |  10 [31m--[m
+ content/Llimarn/Nature/Rueta.md                    |  21 [31m---[m
+ content/Llimarn/Nature/Spirits.md                  |   7 [31m-[m
+ content/Llimarn/Nature/The Alpaca.md               |  10 [31m--[m
+ content/Llimarn/Nature/The Fog Ocean.md            |  20 [31m---[m
+ content/Llimarn/Nature/The Polaru Peninsula.md     |   8 [31m-[m
+ content/Llimarn/Nature/The Shiltono.md             |   7 [31m-[m
+ content/Llimarn/Nature/The Stamp.md                |   8 [31m-[m
+ content/Llimarn/Nature/The Tocoimar.md             |   6 [31m-[m
+ content/Llimarn/Nature/The True Sea.md             |   6 [31m-[m
+ content/Llimarn/Nature/Time In Llimarn.md          |  43 [31m-----[m
+ content/Llimarn/Places/Divarnal Falls.md           |  13 [31m--[m
+ content/Llimarn/Places/Fornimer on Von.md          |  10 [31m--[m
+ content/Llimarn/Places/Llimarn.md                  |  10 [31m--[m
+ content/Llimarn/Places/Nilomest.md                 |  23 [31m---[m
+ content/Llimarn/Places/Shatvue on Imar.md          |  23 [31m---[m
+ content/Llimarn/Places/Vermoth Polm.md             |  34 [31m----[m
+ content/Miscellaneous/88x31 Button Template.md     |   3 [31m-[m
+ content/Miscellaneous/World Concepts.md            |   8 [31m-[m
+ content/index.md                                   |  52 [31m------[m
+ content/test.md                                    |  52 [31m------[m
+ quartz.config.yaml                                 |  13 [32m+[m[31m-[m
+ quartz/styles/custom.scss                          |  16 [32m+[m[31m-[m
+ 76 files changed, 17 insertions(+), 934 deletions(-)

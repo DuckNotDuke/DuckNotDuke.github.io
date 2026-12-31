@@ -2,12 +2,27 @@
 
 <div class="outer"><div class="inner"></div></div>
 
+<!-- About Me Start -->
+<div class="bg"><div class="in2"><div class="intro">about me</div>
+
+<p>Hey, I'm Pilot (though I also go by Duck)! I started this site after I saw a video about the old internet revival. After multiple renamings of the site and false starts, I have finally created this! I am an avid TTRPG player, and I have worked on many worldbuilding projects. I hope you enjoy the projects I share here!</p>
+</div></div>
+<!-- About Me End -->
+
 <!-- Intro Start -->
-<div class="bg"><div class="in2"><div class="intro">introduction</div>
+<div class="bgwide"><div class="in2wide"><div class="intro">introduction</div>
 
 <p>This is my gateway to South Rain, my personal site were I will be sharing my worldbuilding. On South Rain I am currently documenting a world/setting of my creation: Llimarn. Llimarn is a medieval setting that takes place on a section of a mountain range over a sea of warping and lethal fog.</p>
 </div></div>
 <!-- Intro End -->
+
+<!-- Suggested Start -->
+<div class="bgwide"><div class="in2wide"><div class="intro">suggested starting articles</div>
+<p><a href="https://southrain.net/llimarn/history/origin-of-llimarn's-animals-and-monsters#the-story-of-blessed-rain-and-light">Origin of Llimarn's Animals and Monsters</a> - This article details a semi-mythical event that explains the origin of the fog sea, the Hethsune, the Amshu, and this worlds monsters. - This article goes over the common clothing in Llimarn, such as Polmap hats.</p>
+<p><a href="https://southrain.net/llimarn/nature/monsoon-grass">Monsoon Grass</a> - This article documents a common plant in Llimarn, or more specifically, two plants with a symbiotic relationship under the umbrella term of "Monsoon Grass."</p>
+<p><a href="https://southrain.net/llimarn/nature/time-in-llimarn">Time In Llimarn</a> -  This article explains how the length of the year and the endless downpour of Monsoon has effected the world.</p>
+</div></div>
+<!-- Suggested Start -->
 
 <!-- Suggested Start -->
 <div class="bgwide"><div class="in2wide"><div class="intro">suggested starting articles</div>
