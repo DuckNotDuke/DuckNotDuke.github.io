@@ -39,12 +39,9 @@ banner_y: 50.0%
 > [!quote]- Changelog
 > ![[Changelog]]
 
->[!note]- Guestbook
+>[!note]- My Guestbook!
 ><iframe width="100%" height="700" src="https://southrain.atabook.org" style="border: none;"></iframe>
 
-
-
-<!-- Buttons Start -->
 ## Other Cool Sites!
 <div style="flex-wrap: wrap; display:flex; align-items:center; gap:4px;">
 
@@ -66,6 +63,3 @@ banner_y: 50.0%
 
 ## Neighbors
 <p style="color: white;">I don't have any at the moment! If you want to do a button swap, please say do in my guestbook!</p>
-<!-- Buttons End -->
-
-</div>
