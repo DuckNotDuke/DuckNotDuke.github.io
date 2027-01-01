@@ -11,7 +11,7 @@ socialDescription: '"For 140 days, allegiance is forgotten, but so is strife and
 ---
  While this world is similar to Earth in length of day, its years are substantially longer, being 560 days long. A single season is 140 days. Each week is seven days long, and each month is four weeks long. There are 15 months of 28 days, followed by a monthless period of 140 days (what would be five months) that covers [[#The Seasons|Monsoon]]. Each season takes up five month, except for Monsoon which takes up the monthless period. Humans develop at the same rate as on earth.
 
-> [!info]- Converting Llimarn and Earth Years
+> [!info] Converting Llimarn and Earth Years
 >When I give the age of something, I will provide their Llimarn years age (LYA), followed by their Earth years age (EYA) in parentheses. To convert between LYA and EYA, use the following equations.
 >$LYA=EYA\times\frac{560}{365}$
 >$EYA=LYA\times\frac{365}{560}$

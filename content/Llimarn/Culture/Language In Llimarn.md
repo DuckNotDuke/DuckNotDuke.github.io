@@ -4,8 +4,8 @@ banner_y: 50.0%
 tags:
   - WIP
 ---
-These are the suffixes/prefixes I use to help make names for places.
-# [[Llimarn|Llimarnic]] Suffixes and Prefixes
+# [[Llimarn|Llimarnic]]
+## Suffixes and Prefixes
 1. Shu/Su: Means middle man, or an in-between location or thing.
 2. Von: River.
 3. Imar: Body of water of fog, but usually not a river.
@@ -21,10 +21,48 @@ These are the suffixes/prefixes I use to help make names for places.
 13. Hol: Land/country. Sufix only, so for example, example-hol. It is pronounced like the word hall.
 14. Lot: Mouth, speech, or voice.
 15. Vonlot: River mouth.
-### Banned Combos for the Kestrinic People
-1. Th, as in non voiced version, as in theater. Instead, use "k," so *theater* would become *keater*.
-2. Ch, use sh instead.
-# [[Kestrina|Kestrinic]] Suffixes and Prefixes
+## Sound Bank
+Letter. /IPA Character/ (Example Word)
+> [!multi-column]
+> 
+> > [!note] Stops
+> > p. /p/ (purpose)
+> > t. /t/ (water)
+> > d. /d/ (dark)
+> > k. /k/ (current)
+> 
+> >[!note] Nasals
+> >m. /m/ (moon)
+> >n. /n/ (north)
+> >v. /v/ (very)
+> 
+> > [!note] Fricatives
+> > th. /θ/ (thunder)
+> > th. /ð/ (there)
+> > s. /s/ (south)
+> > h. /h/ (hall)
+> > sh. /ʃ/ (fish)
+> > z. /z/ (zebra)
+> > f. /f/ (fall)
+> 
+> > [!note] Liquids & Glides
+> > l. /l/ (fall)
+> > r. /r/ (rain)
+> > tt. /ɾ/ (butter)
+> > y. /j/ (yet)
+> > w. /w/ (west)
+>
+> > [!note] Vowels
+> > i. /e/ (pig)
+> > e. /ɛ/ (pen)
+> > u. /u/ (flute)
+> > o. /o/ (so)
+> > a. /a/ (spa)
+> > ē. /i/ (see)
+
+
+# [[Kestrina|Kestrinic]]
+## Suffixes and Prefixes
 1. Ku: Means middle man, or an in-between location.
 2. Forn: A castle or fort.
 3. Nol: Mountain, wall, or highpoint.
@@ -35,3 +73,4 @@ These are the suffixes/prefixes I use to help make names for places.
 8. Kan: Land/country. Sufix only, so for example, example-hol.
 ### Banned Combos for the Kestrinic People
 1. Th, as in non voiced version, as in theater. Instead, use "k," so *theater* would become *keater*.
+## Sound Bank

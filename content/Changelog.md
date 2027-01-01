@@ -6,6 +6,17 @@ SIze:
 ## December 30, 2026
 ### Site-Wide
 - Fonts: Changed all the fonts! I got it working! I never want to look at the f12 screen again!
+### Llimarn
+#### New Articles
+- No new articles for Llimarn today.
+#### Modified Articles
+- [[Names in Llimarn]]: Added additional info and switched name order from "Last First-Suffix" to "First-Suffix Last."
+- [[Time In Llimarn]]: Made "Converting Llimarn and Earth Years" callout start popped open.
+- [[Vermoth Polm]]: Added a bit of additional info about the heir to the Hipolm family
+- [[Language In Llimarn]]
+	- Changed name from Suffixes and Prefixes to "Language In Llimarn."
+	- Restructured article.
+	- Added sound banks.
 - - -
 ## December 30, 2026
 ### Site-Wide
@@ -66,7 +77,7 @@ I hope everyone had a fabulous Xmas yesterday!
 - [[Pure Humans]]: Removed redundant links to [[Hethsune]].
 - [[Kestrina]]: Removed "Questions I Need To Answer" header from Author's Notes callout.
 - [[Nilomest]]: Added `>[!info] Overview` to starting callout to make it standardized with the other settlements.
-- [[Suffixes and Prefixes]]: Added new Kestrinic suffixes and prefixes.
+- [[Language In Llimarn]]: Added new Kestrinic suffixes and prefixes.
 - [[Divination in Llimarn]]: Expanded to have Ruelot, Pomlot, and Kothlot
 - [[Spirits|Spirit]]: Put into Nature folder (moved from not being in any folder at all).
 - - -
@@ -84,7 +95,7 @@ Happy Xmas everyone! As a gift to myself, I have **FINALLY** decided how fog boa
 #### Changes
 - [[The Fog Ocean]]: Decided how fog boats work.
 - [[Names in Llimarn]]: Gave the stuff on true names its own article, [[Magic In Llimarn]]
-- [[Suffixes and Prefixes]]: New suffixes and prefixes, as well as a new rule for the [[Llimarn|Llimarnic people]], added.
+- [[Language In Llimarn]]: New suffixes and prefixes, as well as a new rule for the [[Llimarn|Llimarnic people]], added.
 - - -
 ## December 23, 2026
 ### Site-Wide
@@ -157,7 +168,7 @@ ___
 - Added "The Types of Hethsune" to the article [[Hethsune]].
 - Explained how the [[The Shiltono|Shiltono]] kills its prey by falling on it.
 ### Notes
-I am considering expanding [[Suffixes and Prefixes]] into a miniature conlang. I am most likely going to at least add some rules of how these Suffixes/Prefixes can be combined. 
+I am considering expanding [[Language In Llimarn]] into a miniature conlang. I am most likely going to at least add some rules of how these Suffixes/Prefixes can be combined. 
 ___
 ## December 6, 2026
 ### Site-Wide
