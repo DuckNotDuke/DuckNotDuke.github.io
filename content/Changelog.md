@@ -3,12 +3,18 @@ banner_y: 50.0%
 banner: none
 SIze:
 ---
+## January 1, 2027
+Happy new year everyone! Its 2027, and I have resolved **NOT** to make an article a day for the entire year. Because people always fail their resolution within the first three months, I now have to make an article's worth of lore a day!
+### Llimarn
+#### New Articles
+- No new articles for Llimarn today.
+#### Modified Articles
+- [[Shatvue on Imar]]: Added an Inn!
+- - -
 ## December 30, 2026
 ### Site-Wide
 - Fonts: Changed all the fonts! I got it working! I never want to look at the f12 screen again!
 ### Llimarn
-#### New Articles
-- No new articles for Llimarn today.
 #### Modified Articles
 - [[Names in Llimarn]]: Added additional info and switched name order from "Last First-Suffix" to "First-Suffix Last."
 - [[Time In Llimarn]]: Made "Converting Llimarn and Earth Years" callout start popped open.
@@ -16,7 +22,8 @@ SIze:
 - [[Language In Llimarn]]
 	- Changed name from Suffixes and Prefixes to "Language In Llimarn."
 	- Restructured article.
-	- Added sound banks.
+	- Added sound bank for the Llimarnic people.
+- [[Monsoon Grass]]: Fixed a typo.
 - - -
 ## December 30, 2026
 ### Site-Wide

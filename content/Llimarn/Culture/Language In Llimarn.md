@@ -6,7 +6,9 @@ tags:
 ---
 # Languages Spoken in Llimarn
 There are three main languages spoken in Llimarn, with a plethora of local dialects.
-1. Holot: 
+1. Holot: Holot is spoken in all of Llimarn. Its name is derived from hol (country) lot (speech), and over time one of the Ls was removed. Holot is called Mernolic by the [[Kestrina]].
+2. s
+3. Rinestkol: Rinestkol is spoken by the [[Kestrina|Kestrinic]] people, and is not a native language of [[Llimarn]]. It is referred 
 # Conlang
 ## Llimarnic
 ### Suffixes and Prefixes
@@ -31,14 +33,13 @@ Letter. /IPA Character/ (Example Word)
 > 
 > > [!note] Stops
 > > p. /p/ (purpose)
-> > t. /t/ (water)
+> > t. /t/ (tent)
 > > d. /d/ (dark)
 > > k. /k/ (current)
 > 
 > >[!note] Nasals
 > >m. /m/ (moon)
 > >n. /n/ (north)
-> >v. /v/ (very)
 > 
 > > [!note] Fricatives
 > > th. /θ/ (thunder)
@@ -48,6 +49,7 @@ Letter. /IPA Character/ (Example Word)
 > > sh. /ʃ/ (fish)
 > > z. /z/ (zebra)
 > > f. /f/ (fall)
+> >v. /v/ (very)
 > 
 > > [!note] Liquids & Glides
 > > l. /l/ (fall)
@@ -57,13 +59,12 @@ Letter. /IPA Character/ (Example Word)
 > > w. /w/ (west)
 >
 > > [!note] Vowels
-> > i. /e/ (pig)
+> > i. /ɪ/ (pig)
 > > e. /ɛ/ (pen)
 > > u. /u/ (flute)
 > > o. /o/ (so)
 > > a. /a/ (spa)
 > > ē. /i/ (see)
-
 
 ## Kestrinic
 ### Suffixes and Prefixes
@@ -75,6 +76,6 @@ Letter. /IPA Character/ (Example Word)
 6. Mer: Fog.
 7. Kest: Settlement.
 8. Kan: Land/country. Sufix only, so for example, example-hol.
+9. Kol: Mouth, speech, or voice.
 #### Banned Combos for the Kestrinic People
 1. Th, as in non voiced version, as in theater. Instead, use "k," so *theater* would become *keater*.
-### Sound Bank
